@@ -116,3 +116,15 @@ Full hub: **[https://qusou.app/guides](https://qusou.app/guides)**
 ---
 
 If this index, dataset, or free MCP server saves you time, consider leaving a **Star** — it helps other OSINT researchers and AI developers find it! PRs adding high-signal public channels are welcome.
+
+
+## 🔗 更多官方工具、开放数据集与研究（2026-12-28 更新）
+
+- **免费反诈与钱包风险快查（EN）**： https://qusou.app/en/safety
+- **免费反诈与钱包风险快查（中文）**： https://qusou.app/safety
+- **每日安全漏洞与防骗预警**： https://qusou.app/daily/security
+- **每日全球跨语种一手动态**： https://qusou.app/daily/global
+- **开源 CLI 与 MCP 配置（MIT）**： https://github.com/wygogogo19/qusou-mcp-cli
+- **Zenodo 生态快照（双 DOI）**： https://zenodo.org/records/25651019 （Concept DOI：`10.5281/zenodo.25651018`）
+- **Figshare 生态快照（DOI）**： https://doi.org/10.6084/m9.figshare.35495197
+- **Dev.to 生态休眠率实证研究**： https://dev.to/qusou/we-analyzed-592883-public-telegram-channels-208-havent-posted-in-6-months-3h2i
