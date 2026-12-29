@@ -1,80 +1,80 @@
 {
   "slug": "telegram-chinese-channel-index",
   "name": "QuSou Telegram Chinese Channel Index (2026-12)",
-  "snapshot": "2026-12-18",
-  "built_at_cst": "2026-12-18 17:42:24+08:00",
-  "rows": 18270,
+  "snapshot": "2026-12-29",
+  "built_at_cst": "2026-12-29 08:40:03+08:00",
+  "rows": 24277,
   "kinds": {
-    "channel": 18097,
-    "group": 173
+    "channel": 24044,
+    "group": 233
   },
   "categories_top": [
     [
       "resource",
-      739
+      812
     ],
     [
       "bot",
-      614
+      663
     ],
     [
       "tech",
-      276
+      299
     ],
     [
       "software",
-      208
+      228
     ],
     [
       "movie",
-      163
+      176
     ],
     [
       "game",
-      159
+      173
     ],
     [
       "food",
-      147
+      149
     ],
     [
       "crypto",
-      115
+      124
     ],
     [
       "finance",
-      109
+      115
     ],
     [
       "anime",
-      85
-    ],
-    [
-      "music",
-      81
+      103
     ],
     [
       "job",
-      80
+      102
+    ],
+    [
+      "music",
+      92
     ],
     [
       "novel",
-      56
+      57
     ],
     [
       "reading",
-      37
+      38
     ],
     [
       "health",
-      36
+      34
     ]
   ],
   "file": "qusou-telegram-chinese-channels-2026-12.csv.gz",
-  "file_bytes": 1570103,
-  "file_sha256": "574c1cda43029e8a095bd68c7d57aacbe2a2d8f80ebc3a72d85e2d5ecced2f8b",
+  "file_bytes": 2336062,
+  "file_sha256": "31f18a87191a827acd22f00065c28248e353132ba6e0683116b4d8c97486503f",
   "sample_file": "qusou-telegram-chinese-channels-2026-12.sample.csv",
-  "sample_bytes": 18567,
+  "sample_bytes": 18051,
   "schema_file": "qusou-telegram-chinese-channels-2026-12.schema.json",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
