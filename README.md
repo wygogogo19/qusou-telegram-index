@@ -3,16 +3,18 @@
 **English** · **[简体中文 (Full Curated Chinese Directory)](README_ZH.md)**
 
 [![Live Search](https://img.shields.io/badge/Web_Search-qusou.app%2Fen-0b6bcb)](https://qusou.app/en/)
-[![Index Scale](https://img.shields.io/badge/Index-74.8M%2B_Posts_%C2%B7_425K%2B_Channels-16a34a)](data/stats.json)
+[![Index Scale](https://img.shields.io/badge/Index-83.0M%2B_Posts_%C2%B7_724K%2B_Channels-16a34a)](data/stats.json)
 [![Free MCP](https://img.shields.io/badge/Remote_MCP-1%2C000_Free%2FDay-7c3aed)](https://qusou.app/mcp)
 [![Open Dataset](https://img.shields.io/badge/Dataset-CC_BY_4.0-0f766e)](datasets/2026-12/)
 [![Telegram Bot](https://img.shields.io/badge/TG_Bot-@qusouappbot-229ED9)](https://t.me/qusouappbot)
+
+> **Official Open Dataset (`2026-12-29`, `24,277` clean Chinese channels & groups, CC BY 4.0)**: https://qusou.app/datasets/telegram-chinese-channel-index · [Release `v2026-12-29-dataset`](https://github.com/wygogogo19/qusou-telegram-index/releases/tag/v2026-12-29-dataset) · [Hugging Face](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [Kaggle](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
 
 A daily-updated open index, OSINT guide collection, CC BY 4.0 dataset, and **curated Chinese & multilingual public Telegram directory** powered by **[QuSou](https://qusou.app/en/)** — free, no login, public channels and posts only.
 
 - **Web Search (6 languages):** https://qusou.app/en/ · [AR (RTL)](https://qusou.app/ar/) · [FA (RTL)](https://qusou.app/fa/) · [RU](https://qusou.app/ru/) · [HI](https://qusou.app/hi/) · [ZH](https://qusou.app/)
 - **Inside Telegram:** Official Bot https://t.me/qusouappbot · Search Group https://t.me/QuSouSearch
-- **AI Agent MCP (Free Beta):** `https://qusou.app/mcp` (14 tools) · `https://robotbase.cc/mcp` (8 tools)
+- **AI Agent MCP (Free Beta):** `https://qusou.app/mcp` (20 tools) · `https://robotbase.cc/mcp` (8 tools)
 
 ---
 
@@ -30,7 +32,7 @@ Machine-readable snapshot: [`data/stats.json`](data/stats.json) (updated automat
 
 ## Quick Start: Remote MCP for AI Agents (1,000 Free Calls/Day/IP)
 
-Connect Claude Code, Cursor, Windsurf, or any Streamable HTTP MCP client to search **74.8M+ indexed public Telegram posts** with **zero Telegram login, zero MTProto session, and zero API key**.
+Connect Claude Code, Cursor, Windsurf, or any Streamable HTTP MCP client to search **83.0M+ indexed public Telegram posts** with **zero Telegram login, zero MTProto session, and zero API key**.
 
 **Claude Code:**
 ```bash
