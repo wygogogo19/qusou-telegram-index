@@ -1,8 +1,8 @@
 # QuSou Telegram Chinese Channel Index (2026-12)
 
-> **Official Dataset Page & Live Documentation**: https://qusou.app/datasets/telegram-chinese-channel-index
+> **Official Dataset Page & Live Documentation**: [QuSou Chinese Telegram channel dataset](https://qusou.app/datasets/telegram-chinese-channel-index)
 >
-> **Live Search & API (724K+ public channels · 83.0M+ posts · 13+ languages)**: https://qusou.app/ · **Open Data Hub**: https://qusou.app/datasets · **Free Remote MCP (1,000 calls/day/IP, no login)**: https://qusou.app/developers · **Free Scam & Wallet Check**: https://qusou.app/en/safety
+> **Live Search & API (724K+ public channels · 83.0M+ posts · 13+ languages)**: [multilingual Telegram search engine](https://qusou.app/en/) · **Open Data Hub**: [open Telegram datasets hub](https://qusou.app/datasets) · **Free Remote MCP (1,000 calls/day/IP, no login)**: [Telegram MCP server](https://qusou.app/developers) · **Free Scam & Wallet Check**: [Telegram scam and wallet check](https://qusou.app/en/safety)
 
 **Latest Snapshot**: `2026-12-29` (`24,277` rows: `24,044` channels + `233` groups, `+6,007` vs `2026-12-18`) · **License**: **CC BY 4.0**
 
@@ -34,9 +34,9 @@ As of **2026-12-29 08:40 (Asia/Shanghai, UTC+8)** (`/api/stats`), QuSou indexes 
 ## Scope & Citation (CC BY 4.0)
 
 - **Metadata only**: no message text, no private chats/groups, no ordinary-user identities, no bots (`0` bots).
-- **Attribution**: **QuSou 趣搜** — https://qusou.app/datasets/telegram-chinese-channel-index (CC BY 4.0)
+- **Attribution**: **QuSou 趣搜** — [QuSou Chinese Telegram channel dataset](https://qusou.app/datasets/telegram-chinese-channel-index) (CC BY 4.0)
 
-> QuSou 趣搜. (2026). *QuSou Telegram Chinese Channel Index (2026-12, Snapshot 2026-12-29)* [Data set]. https://qusou.app/datasets/telegram-chinese-channel-index . CC BY 4.0.
+> QuSou 趣搜. (2026). *QuSou Telegram Chinese Channel Index (2026-12, Snapshot 2026-12-29)* [Data set]. [QuSou Chinese Telegram channel dataset](https://qusou.app/datasets/telegram-chinese-channel-index) . CC BY 4.0.
 
 ```bibtex
 @misc{qusou2026telegramchannels,
@@ -54,12 +54,12 @@ As of **2026-12-29 08:40 (Asia/Shanghai, UTC+8)** (`/api/stats`), QuSou indexes 
 
 ## All Mirrors & Related Research
 
-- **Official Dataset Page**: https://qusou.app/datasets/telegram-chinese-channel-index
+- **Official Dataset Page**: [QuSou Chinese Telegram channel dataset](https://qusou.app/datasets/telegram-chinese-channel-index)
 - **Hugging Face Dataset**: https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index
 - **Hugging Face Storage Bucket**: https://huggingface.co/buckets/wygogogo/qusou-telegram-chinese-channel-index
 - **Kaggle Dataset**: https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12
 - **Ecosystem Snapshot DOIs**: Zenodo https://doi.org/10.5281/zenodo.25651018 · Figshare https://doi.org/10.6084/m9.figshare.35495197
-- **2026-12 Ecosystem Report**: https://qusou.app/reports/2026-12 · **OSINT Guides**: https://qusou.app/guides
+- **2026-12 Ecosystem Report**: [2026-12 Chinese Telegram ecosystem report](https://qusou.app/reports/2026-12) · **OSINT Guides**: [Telegram OSINT guides](https://qusou.app/guides)
 - **MCP Server & CLI**: PyPI https://pypi.org/project/qusou-mcp-cli/ · Glama (`A · A · B`) https://glama.ai/mcp/servers/wygogogo19/qusou-mcp-cli · GitHub https://github.com/wygogogo19/qusou-mcp-cli
 - **Empirical Studies**: Dev.to (Crypto Wallet & Spam) https://dev.to/qusou/133937-crypto-wallet-mentions-in-7-days-on-public-telegram-why-tron-706-dominates-202-of-2610 · Hashnode (Zero-Dependency MCP) https://qusou.hashnode.dev/building-a-zero-dependency-telegram-osint-mcp-server-and-what-5-27m-public-posts-revealed
 - **Telegram**: Bot https://t.me/qusouappbot · Community Hall https://t.me/QuSouSearch
