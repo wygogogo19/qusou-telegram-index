@@ -1,7 +1,7 @@
 {
   "dataset": {
     "name": "QuSou Telegram Chinese Channel Index (2026-12)",
-    "snapshot": "2026-12-18",
+    "snapshot": "2026-12-29",
     "license": "CC BY 4.0"
   },
   "fields": [
@@ -69,7 +69,7 @@
   "files": {
     "full": "qusou-telegram-chinese-channels-2026-12.csv.gz",
     "sample": "qusou-telegram-chinese-channels-2026-12.sample.csv",
-    "sha256": "574c1cda43029e8a095bd68c7d57aacbe2a2d8f80ebc3a72d85e2d5ecced2f8b",
-    "bytes": 1570103
+    "sha256": "31f18a87191a827acd22f00065c28248e353132ba6e0683116b4d8c97486503f",
+    "bytes": 2336062
   }
 }
