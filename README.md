@@ -8,11 +8,11 @@
 [![Open Dataset](https://img.shields.io/badge/Dataset-CC_BY_4.0-0f766e)](datasets/2026-12/)
 [![Telegram Bot](https://img.shields.io/badge/TG_Bot-@qusouappbot-229ED9)](https://t.me/qusouappbot)
 
-> **Official Open Dataset (`2026-12-29`, `24,277` clean Chinese channels & groups, CC BY 4.0)**: https://qusou.app/datasets/telegram-chinese-channel-index · [Release `v2026-12-29-dataset`](https://github.com/wygogogo19/qusou-telegram-index/releases/tag/v2026-12-29-dataset) · [Hugging Face](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [Kaggle](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
+> **Official Open Dataset (`2026-12-29`, `24,277` clean Chinese channels & groups, CC BY 4.0)**: [Chinese Telegram channel dataset](https://qusou.app/datasets/telegram-chinese-channel-index) · [Release `v2026-12-29-dataset`](https://github.com/wygogogo19/qusou-telegram-index/releases/tag/v2026-12-29-dataset) · [Hugging Face](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index) · [Kaggle](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
 
 A daily-updated open index, OSINT guide collection, CC BY 4.0 dataset, and **curated Chinese & multilingual public Telegram directory** powered by **[QuSou](https://qusou.app/en/)** — free, no login, public channels and posts only.
 
-- **Web Search (6 languages):** https://qusou.app/en/ · [AR (RTL)](https://qusou.app/ar/) · [FA (RTL)](https://qusou.app/fa/) · [RU](https://qusou.app/ru/) · [HI](https://qusou.app/hi/) · [ZH](https://qusou.app/)
+- **Web Search (6 languages):** [Telegram channel search engine](https://qusou.app/en/) · [AR (RTL)](https://qusou.app/ar/) · [FA (RTL)](https://qusou.app/fa/) · [RU](https://qusou.app/ru/) · [HI](https://qusou.app/hi/) · [ZH](https://qusou.app/)
 - **Inside Telegram:** Official Bot https://t.me/qusouappbot · Search Group https://t.me/QuSouSearch
 - **AI Agent MCP (Free Beta):** `https://qusou.app/mcp` (20 tools) · `https://robotbase.cc/mcp` (8 tools)
 
@@ -122,7 +122,7 @@ If this index, dataset, or free MCP server saves you time, consider leaving a **
 
 ## 🔗 更多官方工具、开放数据集与研究（2026-12-28 更新）
 
-- **免费反诈与钱包风险快查（EN）**： https://qusou.app/en/safety
+- **免费反诈与钱包风险快查（EN）**： [Telegram scam and wallet lookup](https://qusou.app/en/safety)
 - **免费反诈与钱包风险快查（中文）**： https://qusou.app/safety
 - **每日安全漏洞与防骗预警**： https://qusou.app/daily/security
 - **每日全球跨语种一手动态**： https://qusou.app/daily/global
