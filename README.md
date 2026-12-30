@@ -23,7 +23,7 @@ A daily-updated open index, OSINT guide collection, CC BY 4.0 dataset, and **cur
 <!-- STATS_START -->
 | Indexed Posts | Public Channels | Public Groups | Languages | Free MCP Quota | Last Synced |
 | ---: | ---: | ---: | :---: | :---: | :---: |
-| **84,859,058** | **729,410** | **2,252** | **6** (EN/ZH/AR/FA/RU/HI) | **1,000/day/IP** (Free Beta) | `2026-12-29 16:22 CST` |
+| **87,831,005** | **748,922** | **2,397** | **6** (EN/ZH/AR/FA/RU/HI) | **1,000/day/IP** (Free Beta) | `2026-12-30 15:57 CST` |
 <!-- STATS_END -->
 
 Machine-readable snapshot: [`data/stats.json`](data/stats.json) (updated automatically via [GitHub Actions](.github/workflows/update-stats.yml)).
