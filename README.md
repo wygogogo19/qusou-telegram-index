@@ -3,7 +3,7 @@
 **English** · **[简体中文 (Full Curated Chinese Directory)](README_ZH.md)**
 
 [![Live Search](https://img.shields.io/badge/Web_Search-qusou.app%2Fen-0b6bcb)](https://qusou.app/en/)
-[![Index Scale](https://img.shields.io/badge/Index-83.0M%2B_Posts_%C2%B7_724K%2B_Channels-16a34a)](data/stats.json)
+[![Index Scale](https://img.shields.io/badge/Index-89.5M%2B_Posts_%C2%B7_761K%2B_Entities-16a34a)](data/stats.json)
 [![Free MCP](https://img.shields.io/badge/Remote_MCP-1%2C000_Free%2FDay-7c3aed)](https://qusou.app/mcp)
 [![Open Dataset](https://img.shields.io/badge/Dataset-CC_BY_4.0-0f766e)](datasets/2026-12/)
 [![Telegram Bot](https://img.shields.io/badge/TG_Bot-@qusouappbot-229ED9)](https://t.me/qusouappbot)
@@ -12,7 +12,7 @@
 
 A daily-updated open index, OSINT guide collection, CC BY 4.0 dataset, and **curated Chinese & multilingual public Telegram directory** powered by **[QuSou](https://qusou.app/en/)** — free, no login, public channels and posts only.
 
-- **Web Search (6 languages):** [Telegram channel search engine](https://qusou.app/en/) · [AR (RTL)](https://qusou.app/ar/) · [FA (RTL)](https://qusou.app/fa/) · [RU](https://qusou.app/ru/) · [HI](https://qusou.app/hi/) · [ZH](https://qusou.app/)
+- **Web Search (6 languages):** [Telegram channel search engine](https://qusou.app/en/) · [AR (RTL)](https://qusou.app/ar/) · [FA (RTL)](https://qusou.app/fa/) · [RU](https://qusou.app/ru/) · [HI](https://qusou.app/hi/) · [ZH](https://qusou.app/zh/)
 - **Inside Telegram:** Official Bot https://t.me/qusouappbot · Search Group https://t.me/QuSouSearch
 - **AI Agent MCP (Free Beta):** `https://qusou.app/mcp` (20 tools) · `https://robotbase.cc/mcp` (8 tools)
 
@@ -23,7 +23,7 @@ A daily-updated open index, OSINT guide collection, CC BY 4.0 dataset, and **cur
 <!-- STATS_START -->
 | Indexed Posts | Public Channels | Public Groups | Languages | Free MCP Quota | Last Synced |
 | ---: | ---: | ---: | :---: | :---: | :---: |
-| **87,831,005** | **748,922** | **2,397** | **6** (EN/ZH/AR/FA/RU/HI) | **1,000/day/IP** (Free Beta) | `2026-12-30 15:57 CST` |
+| **89,589,245** | **759,133** | **2,559** | **13** (incl. EN/ZH/AR/FA/RU/HI) | **1,000/day/IP** (Free Beta) | `2026-12-31 13:45 CST` |
 <!-- STATS_END -->
 
 Machine-readable snapshot: [`data/stats.json`](data/stats.json) (updated automatically via [GitHub Actions](.github/workflows/update-stats.yml)).
@@ -32,7 +32,7 @@ Machine-readable snapshot: [`data/stats.json`](data/stats.json) (updated automat
 
 ## Quick Start: Remote MCP for AI Agents (1,000 Free Calls/Day/IP)
 
-Connect Claude Code, Cursor, Windsurf, or any Streamable HTTP MCP client to search **83.0M+ indexed public Telegram posts** with **zero Telegram login, zero MTProto session, and zero API key**.
+Connect Claude Code, Cursor, Windsurf, or any Streamable HTTP MCP client to search **89.5M+ indexed public Telegram posts** with **zero Telegram login, zero MTProto session, and zero API key**.
 
 **Claude Code:**
 ```bash
@@ -58,6 +58,14 @@ python3 examples/mcp_quickstart.py OSINT
 Discovery & Docs: [`/developers`](https://qusou.app/developers) · [`/llms.txt`](https://qusou.app/llms.txt) · [`/openapi.json`](https://qusou.app/openapi.json) · [`/.well-known/mcp/server-card.json`](https://qusou.app/.well-known/mcp/server-card.json)
 
 ---
+
+## Comparisons, Reports & Curated Guides
+
+- [QuSou vs TGStat comparison](https://qusou.app/vs/tgstat) — Side-by-side breakdown of historical post search, SimHash spam folding, and no-login access
+- [QuSou vs JiSou / Chinese TG search comparison](https://qusou.app/vs/jisou) — Clean deduplicated web search vs bot-based Chinese Telegram indexes
+- [Top 25 AI & LLM Telegram channels (2026)](https://qusou.app/guides/top-ai-telegram-channels-2026) — Live-ranked active public AI channels
+- [December 2026 Public Telegram Ecosystem Report](https://qusou.app/reports/2026-12) — Monthly measurements across dormancy, duplication, and public wallet mentions
+- [Public Telegram group & channel discovery guide](https://qusou.app/topic/telegram-find-groups) — Finding active public groups and channels without login
 
 ## Featured OSINT & Multilingual Guides
 
@@ -104,7 +112,7 @@ Full hub: **[https://qusou.app/guides](https://qusou.app/guides)**
 - **GitHub Mirror:** [`datasets/2026-12/`](datasets/2026-12/) · [Release v2026-12-dataset](https://github.com/wygogogo19/qusou-telegram-index/releases/tag/v2026-12-dataset)
 - **Hugging Face:** [wygogogo/qusou-telegram-chinese-channel-index](https://huggingface.co/datasets/wygogogo/qusou-telegram-chinese-channel-index)
 - **Kaggle:** [qusou-telegram-chinese-channel-index-2026-12](https://www.kaggle.com/datasets/morpheuswang8888/qusou-telegram-chinese-channel-index-2026-12)
-- **License:** CC BY 4.0 (docs & lists: CC0-1.0). Attribution: **QuSou 趣搜** (`https://qusou.app/`).
+- **License:** CC BY 4.0 (docs & lists: CC0-1.0). Attribution: **QuSou 趣搜** (`https://qusou.app/datasets/telegram-chinese-channel-index`).
 
 ---
 
